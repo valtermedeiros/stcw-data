@@ -1,0 +1,557 @@
+{
+  "id": "a-vi-1-4",
+  "module_name": "Segurança pessoal e responsabilidades sociais (Tabela A-VI/1-4)",
+  "table_code": "A-VI/1-4",
+  "questions": [
+    {
+      "id": "a-vi-1-4-q1",
+      "question": "Qual é o dever principal de um tripulante?",
+      "options": [
+        "Ignorar regras",
+        "Garantir segurança própria e dos outros",
+        "Evitar trabalho",
+        "Apenas obedecer sem questionar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q2",
+      "question": "O que significa trabalhar em equipa a bordo?",
+      "options": [
+        "Trabalhar sozinho",
+        "Cooperar com os colegas",
+        "Ignorar ordens",
+        "Competir com outros"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q3",
+      "question": "Qual a importância das ordens do comandante?",
+      "options": [
+        "Não são importantes",
+        "Devem ser seguidas para segurança",
+        "São opcionais",
+        "Servem apenas para treino"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q4",
+      "question": "O que fazer ao ouvir um alarme?",
+      "options": [
+        "Ignorar",
+        "Dirigir-se ao posto designado",
+        "Dormir",
+        "Sair do navio"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q5",
+      "question": "Porque é importante comunicar a bordo?",
+      "options": [
+        "Para socializar",
+        "Para garantir segurança",
+        "Para passar tempo",
+        "Não é importante"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q6",
+      "question": "O que são EPIs?",
+      "options": [
+        "Equipamentos de proteção individual",
+        "Equipamentos de pesca",
+        "Equipamentos de navegação",
+        "Equipamentos médicos"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q7",
+      "question": "Quando devem ser usados EPIs?",
+      "options": [
+        "Nunca",
+        "Sempre que necessário",
+        "Apenas em terra",
+        "Só à noite"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q8",
+      "question": "O que é fadiga?",
+      "options": [
+        "Energia extra",
+        "Cansaço extremo",
+        "Alegria",
+        "Motivação"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q9",
+      "question": "A fadiga pode causar:",
+      "options": [
+        "Melhor desempenho",
+        "Erros e acidentes",
+        "Mais atenção",
+        "Nada"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q10",
+      "question": "Como prevenir acidentes?",
+      "options": [
+        "Ignorando regras",
+        "Seguindo procedimentos",
+        "Correndo riscos",
+        "Evitando treino"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-4-q11",
+      "question": "Qual a melhor forma de pedir auxílio durante emergência?",
+      "options": [
+        "Sinalizar com luzes e sinais sonoros",
+        "Fazer silêncio",
+        "Abandonar local",
+        "Gritar sem coordenação"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q12",
+      "question": "O que é responsabilidade social marítima?",
+      "options": [
+        "Ações que reduzem riscos ambientais",
+        "Ignorar pesca ilegal",
+        "Fumar no convés",
+        "Aumentar velocidade a todo custo"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q13",
+      "question": "Qual é a responsabilidade ambiental de um tripulante?",
+      "options": [
+        "Evitar derrames e poluição",
+        "Atirar lixo ao mar",
+        "Ignorar regras ambientais",
+        "Aumentar emissões"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q14",
+      "question": "O que é uma cultura de segurança a bordo?",
+      "options": [
+        "Um ambiente em que todos valorizam e praticam segurança",
+        "Apenas um conjunto de regras escritas",
+        "Um documentário assistido a bordo",
+        "Uma rotina de limpeza"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q15",
+      "question": "Por que é importante relatar condições inseguras?",
+      "options": [
+        "Para prevenir acidentes e melhorar procedimentos",
+        "Para reclamar apenas",
+        "Para atrapalhar a operação",
+        "Para ganhar recompensas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q16",
+      "question": "O que deve ser feito se um colega estiver sob efeito de álcool ou drogas?",
+      "options": [
+        "Notificar o comandante imediatamente",
+        "Ignorar e trabalhar normalmente",
+        "Brincar com ele",
+        "Deixar o colega decidir"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q17",
+      "question": "Qual é o propósito de um plano de segurança do navio?",
+      "options": [
+        "Identificar perigos e ações de mitigação",
+        "Mandar mensagens aos familiares",
+        "Servir como decoração",
+        "Substituir o treino"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q18",
+      "question": "Como a comunicação clara ajuda na segurança?",
+      "options": [
+        "Reduz erros e acelera resposta a incidentes",
+        "Aumenta o volume no convés",
+        "Faz o trabalho demorar mais",
+        "Apenas melhora o humor"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q19",
+      "question": "Por que é importante cumprir horários de descanso?",
+      "options": [
+        "Para reduzir a fadiga e manter atenção",
+        "Para ficar mais tempo no convés",
+        "Para evitar trabalho",
+        "Para ganhar mais horas extras"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q20",
+      "question": "O que significa ser um 'observador de segurança'?",
+      "options": [
+        "Monitorar riscos e interromper atividades inseguras",
+        "Apenas olhar a água",
+        "Reparar equipamentos",
+        "Controlar o pessoal"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q21",
+      "question": "Como deve ser tratada a discriminação a bordo?",
+      "options": [
+        "Reportada e tratada de acordo com procedimentos",
+        "Ignorada para evitar conflitos",
+        "Aceita como normal",
+        "Usada para motivar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q22",
+      "question": "Por que é importante manter áreas de passagem desobstruídas?",
+      "options": [
+        "Para evacuação rápida e segurança geral",
+        "Para facilitar limpeza",
+        "Para permitir descanso",
+        "Para armazenar materiais"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q23",
+      "question": "O que é um comportamento seguro em alturas?",
+      "options": [
+        "Usar proteção contra queda e travar pontos de ancoragem",
+        "Correr no convés",
+        "Olhar para baixo constantemente",
+        "Segurar apenas com uma mão"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q24",
+      "question": "Por que é importante seguir procedimentos de bloqueio/etiquetagem (lockout/tagout)?",
+      "options": [
+        "Para evitar energização acidental de equipamentos",
+        "Para causar atrasos",
+        "Para fechar portas",
+        "Para inspecionar ferramentas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q25",
+      "question": "Como deve comportar-se quem deteta um derrame de óleo?",
+      "options": [
+        "Notificar e conter conforme os procedimentos",
+        "Ignorar e continuar a operação",
+        "Lavar com água quente sem autorização",
+        "Fumar nas imediações"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q26",
+      "question": "Por que a higiene pessoal é importante para a segurança?",
+      "options": [
+        "Reduz a propagação de doenças e mantém a aptidão para trabalhar",
+        "Não tem relação com segurança",
+        "Serve apenas para conforto",
+        "É responsabilidade apenas do enfermeiro"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q27",
+      "question": "O que deve ser feito ao detetar uma fuga de gás?",
+      "options": [
+        "Isolar a fonte, ventilar e notificar",
+        "Fechar a porta e esperar",
+        "Acender um fósforo",
+        "Continuar a trabalhar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q28",
+      "question": "Qual é a importância de usar proteção auditiva em áreas barulhentas?",
+      "options": [
+        "Para evitar perda auditiva e fadiga",
+        "Para parecer profissional",
+        "Para escutar música melhor",
+        "Para bloquear a comunicação"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q29",
+      "question": "O que significa 'segurança proativa'?",
+      "options": [
+        "Identificar e corrigir riscos antes que causem acidentes",
+        "Esperar por incidentes para reagir",
+        "Apenas seguir regras",
+        "Deixar para outros"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q30",
+      "question": "Como a conservação de energia elétrica contribui para segurança?",
+      "options": [
+        "Reduz o risco de sobrecarga e falhas elétricas",
+        "Aumenta a iluminação",
+        "Melhora o conforto",
+        "Evita verificações"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q31",
+      "question": "Por que é importante ler os avisos de segurança e instruções?",
+      "options": [
+        "Para entender riscos e agir corretamente",
+        "Porque é obrigatório",
+        "Para passar tempo",
+        "Para decorar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q32",
+      "question": "Qual é a função de um plano de contingência?",
+      "options": [
+        "Definir como agir em situações de emergência",
+        "Aumentar o número de reuniões",
+        "Reduzir a tripulação",
+        "Planear festas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q33",
+      "question": "Quando se deve usar uma linha de vida pessoal (lanyard) em áreas expostas?",
+      "options": [
+        "Sempre que houver risco de queda e estiver a trabalhar em áreas expostas",
+        "Apenas em terra",
+        "Somente em situações de emergência",
+        "Nunca"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q34",
+      "question": "O que é abordagem de 'Linha de Vida' a bordo?",
+      "options": [
+        "Sistema de ancoragem para prevenir quedas ao longo de passadiços",
+        "Treino de salto",
+        "Lista de tarefas",
+        "Acordo de tripulação"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q35",
+      "question": "Por que é importante manter registos de segurança e incidentes?",
+      "options": [
+        "Para aprender e prevenir reincidência",
+        "Para enganar a fiscalização",
+        "Para decorar o diário",
+        "Para mostrar ao público"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q36",
+      "question": "O que deve ser feito se um colega não estiver a usar o seu EPI?",
+      "options": [
+        "Alertar educadamente e reportar conforme procedimento",
+        "Ignorar para evitar conflitos",
+        "Impor o uso à força",
+        "Esperar que ele se magoe"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q37",
+      "question": "Qual é o objetivo de um exercício de emergência a bordo?",
+      "options": [
+        "Treinar a reação e verificar procedimentos",
+        "Completar um requisito burocrático",
+        "Passar tempo",
+        "Testar equipamentos apenas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q38",
+      "question": "O que significa 'segurança comportamental'?",
+      "options": [
+        "Adotar atitudes e hábitos que previnem acidentes",
+        "Seguir os procedimentos por obrigação",
+        "Apenas usar equipamentos",
+        "Ignorar riscos"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q39",
+      "question": "Como saber quando uma tarefa requer autorização de trabalho seguro?",
+      "options": [
+        "Quando há riscos significativos e é necessário planeamento",
+        "Sempre que for grande",
+        "Só em terra",
+        "Nunca"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q40",
+      "question": "Por que é importante respeitar limites de peso em áreas de armazenamento?",
+      "options": [
+        "Para evitar colapsos e derrames",
+        "Para poupar combustível",
+        "Para facilitar limpeza",
+        "Para ganhar espaço"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q41",
+      "question": "O que é um 'incidente' em termos de segurança?",
+      "options": [
+        "Qualquer evento que poderia ou causou dano",
+        "Uma festa a bordo",
+        "Um atraso na viagem",
+        "Uma rotina de manutenção"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q42",
+      "question": "Como deve ser tratada a segurança de viajantes e visitantes a bordo?",
+      "options": [
+        "Informar sobre regras e fornecer EPI quando necessário",
+        "Deixar por conta deles",
+        "Cobrar pela visita",
+        "Ignorar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q43",
+      "question": "O que significa 'permissão de trabalho' (Work Permit) a bordo?",
+      "options": [
+        "Documento que autoriza tarefas de risco após avaliação",
+        "Lista de palavras de ordem",
+        "Documento de bordo",
+        "Relatório de horas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q44",
+      "question": "Por que é importante manter o convés livre de obstáculos?",
+      "options": [
+        "Para evitar tropeços e permitir evacuação",
+        "Para mostrar organização",
+        "Para facilitar limpeza",
+        "Para acomodar equipamento"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q45",
+      "question": "Quando é obrigatório o uso de capacete (EPI)?",
+      "options": [
+        "Ao trabalhar em áreas com risco de queda de objetos",
+        "Ao caminhar no convés",
+        "Ao dormir",
+        "Ao cozinhar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q46",
+      "question": "O que deve ser feito antes de iniciar uma tarefa com risco elétrico?",
+      "options": [
+        "Desligar a fonte e verificar ausência de tensão",
+        "Tocar nos fios para testar",
+        "Ligar todos os dispositivos",
+        "Usar água"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q47",
+      "question": "Qual é o propósito de um briefing de segurança antes de iniciar uma operação?",
+      "options": [
+        "Garantir que todos compreendam riscos e procedimentos",
+        "Para preencher papelada",
+        "Para entreter a tripulação",
+        "Para atrasar o trabalho"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q48",
+      "question": "Por que é importante seguir as instruções de segurança do fabricante de equipamentos?",
+      "options": [
+        "Para evitar falhas e acidentes",
+        "Para diminuir a produtividade",
+        "Para aumentar o custo",
+        "Para impressionar a gerência"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q49",
+      "question": "Como a prática de 'parar e pensar' (stop and think) ajuda a evitar acidentes?",
+      "options": [
+        "Permite avaliar riscos antes de agir",
+        "Faz perder tempo",
+        "Aumenta a ansiedade",
+        "Não tem efeito"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-4-q50",
+      "question": "Por que é importante conhecer a localização dos equipamentos de emergência?",
+      "options": [
+        "Para poder agir rapidamente em caso de incidente",
+        "Para decorar o navio",
+        "Para ganhar tempo de lazer",
+        "Para dar informações a visitantes"
+      ],
+      "correct_answer": 0
+    }
+  ]
+}

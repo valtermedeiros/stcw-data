@@ -1,0 +1,6 @@
+# OS / editor noise (data repo has no build output)
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

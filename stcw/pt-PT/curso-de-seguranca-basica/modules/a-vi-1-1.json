@@ -1,0 +1,557 @@
+{
+  "id": "a-vi-1-1",
+  "module_name": "Técnicas pessoais de sobrevivência (Tabela A-VI/1-1)",
+  "table_code": "A-VI/1-1",
+  "questions": [
+    {
+      "id": "a-vi-1-1-q1",
+      "question": "O colete salva-vidas serve para:",
+      "options": [
+        "Afundar",
+        "Flutuar",
+        "Aumentar a velocidade de natação",
+        "Remar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q2",
+      "question": "Ao cair à água, deve:",
+      "options": [
+        "Entrar em pânico",
+        "Controlar a respiração",
+        "Retirar o colete",
+        "Nadar imediatamente sem avaliar o ambiente"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q3",
+      "question": "A posição HELP serve para:",
+      "options": [
+        "Descansar",
+        "Conservar o calor corporal",
+        "Nadar mais depressa",
+        "Afundar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q4",
+      "question": "Bote salva-vidas é usado para:",
+      "options": [
+        "Pescar",
+        "Evacuação",
+        "Dormir",
+        "Treinar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q5",
+      "question": "Hipotermia é:",
+      "options": [
+        "Aquecimento",
+        "Perda de calor corporal",
+        "Energia",
+        "Força"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q6",
+      "question": "Sinais de socorro incluem:",
+      "options": [
+        "Luzes e foguetes",
+        "Música",
+        "Gritos apenas",
+        "Nada"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q7",
+      "question": "Água do mar deve ser:",
+      "options": [
+        "Bebida",
+        "Evitada",
+        "Aquecida",
+        "Misturada"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q8",
+      "question": "Agrupar sobreviventes ajuda a:",
+      "options": [
+        "Perder calor",
+        "Manter calor",
+        "Afundar",
+        "Separar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q9",
+      "question": "Sinalizadores pirotécnicos servem para:",
+      "options": [
+        "Iluminar a zona",
+        "Pedir ajuda",
+        "Sinalizar posição em emergência",
+        "Treinar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q10",
+      "question": "O frio extremo pode causar:",
+      "options": [
+        "Força",
+        "Hipotermia",
+        "Energia",
+        "Velocidade"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-1-q11",
+      "question": "Quando usar o sinal SOS?",
+      "options": [
+        "Quando houver gravidade evidente",
+        "Durante rotina normal",
+        "Durante inspeção",
+        "Ao amanhecer"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q12",
+      "question": "O que dá mais flutuação numa balsa?",
+      "options": [
+        "Distribuir peso uniformemente",
+        "Juntar tripulantes num lado",
+        "Saltar para dentro",
+        "Insuflar o casco"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q13",
+      "question": "Qual o canal VHF de socorro internacional?",
+      "options": [
+        "16",
+        "13",
+        "12",
+        "10"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q14",
+      "question": "Em balsa, usar vestuário seco ajuda a:",
+      "options": [
+        "Aumentar calor corporal",
+        "Diminuir sinalização",
+        "Aumentar peso",
+        "Evitar visibilidade"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q15",
+      "question": "Ao avistar um navio durante abandono, deve-se:",
+      "options": [
+        "Sinalizar com espelho ou luz",
+        "Nadar até ele",
+        "Gritar sem direção",
+        "Esconder-se"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q16",
+      "question": "Em exercício de abandono, deve-se:",
+      "options": [
+        "Praticar colocação do colete e entrar na balsa",
+        "Ignorar o aviso",
+        "Correr sem direção",
+        "Levar bagagem pessoal"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q17",
+      "question": "O sinal sonoro de abandono é:",
+      "options": [
+        "Série de 7 apitos curtos",
+        "1 apito longo",
+        "2 apitos longos",
+        "Silêncio"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q18",
+      "question": "Em balsa, o sistema para manter calor é:",
+      "options": [
+        "Agrupar-se em círculo",
+        "Ficar espalhado",
+        "Mover-se constantemente",
+        "Brincar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q19",
+      "question": "A principal função do fato de imersão é:",
+      "options": [
+        "Vedar a entrada de água",
+        "Correr mais rápido",
+        "Aumentar a visão",
+        "Servir de travesseiro"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q20",
+      "question": "Qual a melhor forma de entrar na água durante abandono?",
+      "options": [
+        "Salto controlado, com colete",
+        "Mergulho de cabeça",
+        "Correr e pular",
+        "Sem colete"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q21",
+      "question": "O texto de emergência 'MAYDAY' significa:",
+      "options": [
+        "Situação de perigo extremo",
+        "Boa visibilidade",
+        "Fim do turno",
+        "Sem importância"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q22",
+      "question": "Um EPIRB transmite sinal para:",
+      "options": [
+        "Satélites de socorro",
+        "Navios próximos",
+        "Apenas helicópteros",
+        "Nada"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q23",
+      "question": "A cor de uma bóia salva-vidas é geralmente:",
+      "options": [
+        "Laranja",
+        "Azul",
+        "Verde",
+        "Amarelo"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q24",
+      "question": "Para que serve a proteção térmica num fato de sobrevivência?",
+      "options": [
+        "Reduzir a perda de calor corporal",
+        "Aumentar a velocidade de deslocação",
+        "Melhorar a visibilidade",
+        "Aumentar o peso do fato"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q25",
+      "question": "O que é mais importante durante uma operação de busca e salvamento?",
+      "options": [
+        "Manter comunicação clara",
+        "Correr para o local",
+        "Usar sinalizador apenas",
+        "Ignorar coordenadas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q26",
+      "question": "Qual a ação correta ao usar um sinalizador?",
+      "options": [
+        "Apontar para o céu e não para pessoas",
+        "Apontar sempre para o mar",
+        "Apontar para a pessoa mais próxima",
+        "Acender dentro da cabine"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q27",
+      "question": "O que deve ser feito primeiro numa balsa insuflável?",
+      "options": [
+        "Verificar se todos estão a usar o colete",
+        "Comer alimentos",
+        "Começar a nadar",
+        "Saltar para fora"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q28",
+      "question": "Qual é a função do sinalizador de fumo?",
+      "options": [
+        "Aumentar a visibilidade para os meios de resgate",
+        "Aromatizar o ar",
+        "Aumentar a temperatura",
+        "Reduzir o vento"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q29",
+      "question": "Ao ser resgatado, a tripulação deve:",
+      "options": [
+        "Seguir instruções do resgatador",
+        "Agir sem coordenar",
+        "Ficar em silêncio",
+        "Gritar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q30",
+      "question": "Por que é importante manter o colete bem ajustado?",
+      "options": [
+        "Para evitar que suba acima da cabeça",
+        "Para o colete ficar maior",
+        "Para reduzir a flutuabilidade",
+        "Para facilitar que saia sozinho"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q31",
+      "question": "Em mar agitado, a posição 'HELP' ajuda a:",
+      "options": [
+        "Reduzir perda de calor",
+        "Nadar mais rápido",
+        "Evitar sono",
+        "Melhor visibilidade"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q32",
+      "question": "O que significa comunicar uma emergência por VHF?",
+      "options": [
+        "Efetuar chamada DSC e indicar a posição",
+        "Aumentar o volume",
+        "Desligar o rádio",
+        "Ligar o piloto"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q33",
+      "question": "Que documento pode conter informação útil para o resgate (navio, rota, ocorrências)?",
+      "options": [
+        "Diário de bordo",
+        "Guia de entretenimento",
+        "Lista de compras",
+        "Manual de limpeza"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q34",
+      "question": "Como preservar água potável numa balsa?",
+      "options": [
+        "Não beber água do mar",
+        "Beber água do mar em pequenos goles",
+        "Deitar fora a água potável para reduzir peso",
+        "Misturar água com combustível"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q35",
+      "question": "Qual o objetivo da luz de posição numa balsa?",
+      "options": [
+        "Facilitar a localização noturna",
+        "Decorar a balsa",
+        "Aquecer a água",
+        "Motivar os sobreviventes"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q36",
+      "question": "O que fazer se alguém estiver em choque hipotérmico?",
+      "options": [
+        "Isolá-lo e manter aquecido",
+        "Atirá-lo na água fria",
+        "Forçá-lo a correr",
+        "Ignorar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q37",
+      "question": "Um sinal sonoro no mar deve ser ouvido a:",
+      "options": [
+        "Larga distância",
+        "Apenas perto",
+        "Somente no navio",
+        "Não é necessário"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q38",
+      "question": "Como se chama o equipamento utilizado para localizar náufragos via satélite?",
+      "options": [
+        "EPIRB",
+        "Bússola",
+        "Radar",
+        "GPS de pulso"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q39",
+      "question": "Qual documento identifica o nome da embarcação e seu destino?",
+      "options": [
+        "Diário de bordo",
+        "Lista de passageiros",
+        "Lista de verificação",
+        "Receita"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q40",
+      "question": "Por que é importante manter a calma durante abandono?",
+      "options": [
+        "Melhor coordenação e uso de sinais",
+        "Para parecer corajoso",
+        "Para fugir rápido",
+        "Para evitar trabalho"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q41",
+      "question": "O que é o 'plano de abandono'?",
+      "options": [
+        "Procedimento para evacuação segura",
+        "Mapa do convés",
+        "Lista de comidas",
+        "Relatório de manutenção"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q42",
+      "question": "Ao acionar um extintor, qual o movimento correto?",
+      "options": [
+        "Apontar e apertar o gatilho, varrendo a base do fogo",
+        "Atirar o extintor",
+        "Apontar para cima",
+        "Segurar sem apertar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q43",
+      "question": "O que deve conter o kit de sobrevivência de uma balsa?",
+      "options": [
+        "Sinais de socorro, água, alimentação, primeiros socorros",
+        "Apenas alimentos",
+        "Somente ferramentas",
+        "Apenas papel"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q44",
+      "question": "Qual a importância de manter uma postura fechada em balsa?",
+      "options": [
+        "Reduzir perda de calor",
+        "Aumentar visibilidade",
+        "Melhorar velocidade",
+        "Facilitar o movimento"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q45",
+      "question": "Como determinar se há risco de derrame de combustível?",
+      "options": [
+        "Verificar odor e manchas na água",
+        "Sentar e esperar",
+        "Ignorar sinais",
+        "Aumentar velocidade"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q46",
+      "question": "O que significa o código 'SOS' no contexto marítimo?",
+      "options": [
+        "Socorro urgente",
+        "Sem ondas seguras",
+        "Sem ordem social",
+        "Sem óleo seguro"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q47",
+      "question": "Por que é importante não ingerir água do mar?",
+      "options": [
+        "Pode causar desidratação e danos",
+        "Porque é salgada",
+        "Porque é fria",
+        "Porque não é saborosa"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q48",
+      "question": "O que representa o termo 'hipotermia'?",
+      "options": [
+        "Temperatura corporal muito baixa",
+        "Temperatura muito alta",
+        "Pressão alta",
+        "Desidratação"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q49",
+      "question": "Quando usar o racionamento de água numa balsa?",
+      "options": [
+        "Quando as provisões são limitadas",
+        "Quando há muita água",
+        "Nunca",
+        "Sempre"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-1-q50",
+      "question": "Qual é o objetivo principal dos exercícios de abandono de navio?",
+      "options": [
+        "Garantir que todos saibam a posição dos botes e procedimentos",
+        "Encontrar objetos pessoais",
+        "Fazer uma corrida de vida",
+        "Testar os rádios"
+      ],
+      "correct_answer": 0
+    }
+  ]
+}

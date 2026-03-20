@@ -1,0 +1,513 @@
+{
+  "id": "a-vi-1-2",
+  "module_name": "Prevenção e combate a incêndios (Tabela A-VI/1-2)",
+  "table_code": "A-VI/1-2",
+  "questions": [
+    {
+      "id": "a-vi-1-2-q1",
+      "question": "Qual a primeira ação ao ver fogo?",
+      "options": [
+        "Ignorar",
+        "Dar alarme",
+        "Fugir",
+        "Dormir"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q2",
+      "question": "O triângulo do fogo inclui:",
+      "options": [
+        "Água, ar, calor",
+        "Combustível, oxigénio, calor",
+        "Fumo, calor, água",
+        "Ar, fumo, energia"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q3",
+      "question": "Extintor CO2 é usado para:",
+      "options": [
+        "Fogo elétrico",
+        "Madeira",
+        "Tecidos",
+        "Papel"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q4",
+      "question": "Água não deve ser usada em:",
+      "options": [
+        "Fogo de papel",
+        "Fogo de óleo",
+        "Fogo de madeira",
+        "Fogo de tecido"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q5",
+      "question": "Fumo é perigoso porque:",
+      "options": [
+        "É invisível",
+        "É tóxico",
+        "É frio",
+        "Não afeta"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q6",
+      "question": "O que fazer num espaço com fumo?",
+      "options": [
+        "Ficar em pé",
+        "Rastejar",
+        "Correr",
+        "Ignorar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q7",
+      "question": "Equipamento de respiração serve para:",
+      "options": [
+        "Nadar",
+        "Respirar em ambiente tóxico",
+        "Comunicar",
+        "Apagar fogo"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q8",
+      "question": "Classes de incêndio classificam:",
+      "options": [
+        "Pessoas",
+        "Tipos de fogo",
+        "Navios",
+        "Ferramentas"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q9",
+      "question": "Combustível sólido pertence à classe:",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q10",
+      "question": "Prevenção de incêndios inclui:",
+      "options": [
+        "Desorganização",
+        "Manutenção e limpeza",
+        "Ignorar riscos",
+        "Fumar livremente"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-2-q11",
+      "question": "Que ação reduz risco de incêndios em cozinhas de navio?",
+      "options": [
+        "Limpeza e inspeção de equipamentos",
+        "Deixar óleo derramado",
+        "Usar fogão sem supervisão",
+        "Desligar alarmes"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q12",
+      "question": "Qual o papel da brigada de incêndio?",
+      "options": [
+        "Intervir e isolar o fogo",
+        "Fingir que não existe problema",
+        "Tomar sol",
+        "Ler relatórios apenas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q13",
+      "question": "O sistema de sprinklers atua quando a temperatura é:",
+      "options": [
+        "Elevada e aciona válvula térmica",
+        "Baixa e constante",
+        "Sempre ligado",
+        "Só manual"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q14",
+      "question": "Uma válvula corta-fogo serve para:",
+      "options": [
+        "Isolar compartimentos em incêndio",
+        "Aumentar pressão do vapor",
+        "Ligar alarmes",
+        "Limpar convés"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q15",
+      "question": "Ao ouvir o alarme de incêndio, deve:",
+      "options": [
+        "Ir ao ponto de encontro designado",
+        "Continuar a trabalhar",
+        "Desligar o alarme",
+        "Ignorar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q16",
+      "question": "Portas de compartimento de incêndio devem ser:",
+      "options": [
+        "Mantidas fechadas",
+        "Sempre abertas",
+        "Lentamente destravadas",
+        "Pintadas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q17",
+      "question": "Um sistema fixo de supressão de fogo usa:",
+      "options": [
+        "Dióxido de carbono ou água pulverizada",
+        "Só água fria",
+        "Somente mão humana",
+        "Ar comprimido"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q18",
+      "question": "Detetores de fumo a bordo servem para:",
+      "options": [
+        "Detetar precocemente um incêndio",
+        "Iluminar espaços",
+        "Vibrar",
+        "Desligar alarmes"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q19",
+      "question": "Se a rota de fuga estiver bloqueada, deve-se:",
+      "options": [
+        "Usar rota alternativa e informar",
+        "Voltar e tentar abrir",
+        "Esperar",
+        "Retornar para cabine"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q20",
+      "question": "Como deve ser identificado o extintor adequado para um incêndio elétrico?",
+      "options": [
+        "Pela etiqueta/pictogramas e classe indicada",
+        "Pela cor da parede onde está pendurado",
+        "Pelo peso do extintor",
+        "Pelo tamanho da mangueira"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q21",
+      "question": "A que temperatura uma válvula de alarme térmico dispara?",
+      "options": [
+        "Quando atinge a temperatura definida",
+        "Quando vibra",
+        "Quando há fumo apenas",
+        "Quando o navio balança"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q22",
+      "question": "Qual é o objetivo do sistema de detecção de incêndio?",
+      "options": [
+        "Detetar e alertar precocemente",
+        "Arrefecer o ambiente",
+        "Filtrar o ar",
+        "Fechar portas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q23",
+      "question": "A iluminação de emergência entra em funcionamento quando:",
+      "options": [
+        "Há falha de energia principal",
+        "Faz calor",
+        "Luzes normais estão acesas",
+        "Quando o navio para"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q24",
+      "question": "Que tipo de material normalmente não deve ser armazenado perto de fontes de calor?",
+      "options": [
+        "Líquidos inflamáveis",
+        "Alimentos",
+        "Roupas",
+        "Ferramentas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q25",
+      "question": "Na presença de fumo, a melhor prática é:",
+      "options": [
+        "Rastejar próximo ao chão",
+        "Correr em pé",
+        "Ficar sentado",
+        "Levantar as mãos"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q26",
+      "question": "O que significa um sinal vermelho intermitente num painel de alarme?",
+      "options": [
+        "Alarme de incêndio ativado",
+        "Sistema em manutenção",
+        "Temperatura ideal",
+        "Luz de cortesia"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q27",
+      "question": "Qual é a função dos compartimentos corta-fogo?",
+      "options": [
+        "Conter fogo e limitar propagação",
+        "Arrefecer a água",
+        "Proteger passageiros",
+        "Armazenar equipamentos"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q28",
+      "question": "O que deve ser feito antes de entrar num espaço confinado com risco de vapor?",
+      "options": [
+        "Teste de atmosfera e ventilação",
+        "Entrar rapidamente",
+        "Apagar todos os equipamentos",
+        "Ignorar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q29",
+      "question": "Qual o primeiro passo ao acionar um extintor?",
+      "options": [
+        "Puxar o pino de segurança",
+        "Apontar para cima",
+        "Abrir a válvula",
+        "Correr"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q30",
+      "question": "Por que é importante não usar água em fogo de óleo?",
+      "options": [
+        "A água espalha o óleo e aumenta o fogo",
+        "A água apaga imediatamente",
+        "A água é cara",
+        "A água não é eficaz"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q31",
+      "question": "Que equipamento de proteção individual deve ser usado no combate a incêndio?",
+      "options": [
+        "Proteção respiratória e luvas adequadas",
+        "Calçado aberto",
+        "Óculos de sol",
+        "Roupa ligeira"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q32",
+      "question": "Ao ouvir o alarme de incêndio, deve-se primeiro:",
+      "options": [
+        "Verificar a origem e alertar",
+        "Continuar a trabalhar",
+        "Respirar fundo",
+        "Ligar a música"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q33",
+      "question": "O que é 'porta corta-fogo'?",
+      "options": [
+        "Porta que impede a propagação do fogo",
+        "Porta elétrica",
+        "Porta automática de carga",
+        "Porta de segurança"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q34",
+      "question": "Qual o propósito do sistema de sprinklers automáticos?",
+      "options": [
+        "Apagar fogo automaticamente",
+        "Limpar o convés",
+        "Iluminar áreas",
+        "Aumentar pressão"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q35",
+      "question": "Se um detetor de fumo disparar, deve:",
+      "options": [
+        "Reportar e seguir os procedimentos",
+        "Ignorar",
+        "Desligá-lo",
+        "Bloquear a sirene"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q36",
+      "question": "O que deve ser feito após o combate ao fogo?",
+      "options": [
+        "Reportar e rever procedimentos",
+        "Voltar ao trabalho sem registo",
+        "Desligar o sistema de deteção",
+        "Abrir todas as portas para ventilar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q37",
+      "question": "Outra forma de combater fogo em óleo é com:",
+      "options": [
+        "Pó químico",
+        "Água fria",
+        "Vento",
+        "Areia"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q38",
+      "question": "O que significa a sigla 'RIT' no combate a incêndios?",
+      "options": [
+        "Equipa de Intervenção Rápida (Rapid Intervention Team)",
+        "Relatório de Incidente Técnico",
+        "Rede Interna de Transporte",
+        "Reserva de Intervenção Tática"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q39",
+      "question": "O que é o ponto de encontro em casos de incêndio?",
+      "options": [
+        "Local seguro fora do perigo",
+        "A cabine do capitão",
+        "A sala de máquinas",
+        "O convés inferior"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q40",
+      "question": "Qual é a finalidade principal de um detetor de calor num navio?",
+      "options": [
+        "Detetar aumentos de temperatura antes de o fogo se espalhar",
+        "Alimentar lâmpadas de emergência",
+        "Aumentar a pressão de água",
+        "Avisar o cozinheiro"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q41",
+      "question": "Um alarme de incêndio contínuo geralmente indica:",
+      "options": [
+        "Uma situação de incêndio que exige evacuação ou ação imediata",
+        "Que o turno acabou",
+        "Um treino de rotina",
+        "A necessidade de calibrar alarmes"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q42",
+      "question": "Ao encontrar um foco de incêndio pequeno num compartimento, deve:",
+      "options": [
+        "Atuar rapidamente com o extintor adequado e notificar a equipa",
+        "Esperar para ver se se apaga sozinho",
+        "Abrir todas as portas para ventilar",
+        "Remover tudo do compartimento"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q43",
+      "question": "Por que as portas corta-fogo devem permanecer fechadas?",
+      "options": [
+        "Para impedir a propagação do fogo e do fumo",
+        "Para permitir melhor circulação de ar",
+        "Para manter as pessoas acordadas",
+        "Para deixar o espaço mais frio"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q44",
+      "question": "Qual é a ação mais segura ao encontrar um cabo elétrico em chamas?",
+      "options": [
+        "Isolar a alimentação elétrica antes de agir",
+        "Atirar água sobre ele",
+        "Tocar para verificar",
+        "Cobrir com um pano"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q45",
+      "question": "O que deve ser verificado regularmente num extintor portátil?",
+      "options": [
+        "A pressão do manómetro e o selo de segurança",
+        "A cor da carcaça",
+        "A data de fabrico",
+        "A altura do extintor"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-2-q46",
+      "question": "O que deve ser feito se um detetor de incêndio disparar sem fumo visível?",
+      "options": [
+        "Investigar com equipamento e notificar a brigada",
+        "Ignorar o alarme",
+        "Desligar o sistema e continuar a trabalhar",
+        "Ligar a sirene manualmente"
+      ],
+      "correct_answer": 0
+    }
+  ]
+}

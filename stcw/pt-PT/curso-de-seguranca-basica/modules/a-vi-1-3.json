@@ -1,0 +1,557 @@
+{
+  "id": "a-vi-1-3",
+  "module_name": "Primeiros socorros básicos (Tabela A-VI/1-3)",
+  "table_code": "A-VI/1-3",
+  "questions": [
+    {
+      "id": "a-vi-1-3-q1",
+      "question": "Pessoa inconsciente deve:",
+      "options": [
+        "Ser ignorada",
+        "Ter respiração verificada",
+        "Ser abanada",
+        "Levantar"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-3-q2",
+      "question": "Hemorragia grave:",
+      "options": [
+        "Ignorar",
+        "Aplicar pressão",
+        "Esperar",
+        "Mover"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-3-q3",
+      "question": "Queimadura deve ser:",
+      "options": [
+        "Aquecida",
+        "Arrefecida com água",
+        "Ignorada",
+        "Coberta com óleo"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-3-q4",
+      "question": "RCP serve para:",
+      "options": [
+        "Respirar por alguém",
+        "Massagem estética",
+        "Dormir",
+        "Alongar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q5",
+      "question": "Paragem cardíaca exige:",
+      "options": [
+        "Esperar",
+        "RCP imediata",
+        "Água",
+        "Descanso"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-3-q6",
+      "question": "Fratura deve ser:",
+      "options": [
+        "Movida",
+        "Imobilizada",
+        "Ignorada",
+        "Aquecida"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-3-q7",
+      "question": "Desmaio pode ser causado por:",
+      "options": [
+        "Falta de oxigénio",
+        "Excesso de água",
+        "Força",
+        "Energia"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q8",
+      "question": "Choque é:",
+      "options": [
+        "Estado crítico",
+        "Energia",
+        "Força",
+        "Calor"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q9",
+      "question": "Primeiros socorros devem ser:",
+      "options": [
+        "Rápidos",
+        "Lentos",
+        "Ignorados",
+        "Evitar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q10",
+      "question": "Kit primeiros socorros contém:",
+      "options": [
+        "Ferramentas",
+        "Material médico",
+        "Comida",
+        "Roupa"
+      ],
+      "correct_answer": 1
+    },
+    {
+      "id": "a-vi-1-3-q11",
+      "question": "Para diminuir risco de infeção, o primeiro cuidado é:",
+      "options": [
+        "Lavar as mãos",
+        "Tapar os olhos",
+        "Cantar",
+        "Falar alto"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q12",
+      "question": "O uso de luvas descartáveis em ferida serve para:",
+      "options": [
+        "Proteger a vítima e quem presta ajuda",
+        "Aumentar ferida",
+        "Fazer limpeza visual",
+        "Diminuir esforço"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q13",
+      "question": "Na RCP, a proporção certa de compressões para ventilações é:",
+      "options": [
+        "30:2",
+        "5:1",
+        "10:10",
+        "50:5"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q14",
+      "question": "Um torniquete é usado para:",
+      "options": [
+        "Controlar hemorragia arterial",
+        "Tratamento de queimaduras",
+        "Imobilizar fraturas",
+        "Limpar feridas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q15",
+      "question": "Se a vítima está inconsciente mas respira, deve-se:",
+      "options": [
+        "Colocar em posição de recuperação",
+        "Deitar de costas e esperar",
+        "Levantá-la imediatamente",
+        "Colocar em pé"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q16",
+      "question": "Para reduzir risco de choque elétrico, um desfibrilhador deve ser usado com:",
+      "options": [
+        "Superfície seca e pés afastados",
+        "Água no rosto",
+        "Metais próximos",
+        "Voltímetro ligado"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q17",
+      "question": "Ao tratar uma queimadura, qual é o primeiro passo?",
+      "options": [
+        "Lavar com água fria",
+        "Passar óleo",
+        "Cobrir com tecido seco",
+        "Dar choque"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q18",
+      "question": "No caso de intoxicação, o melhor é:",
+      "options": [
+        "Procurar ajuda médica imediatamente",
+        "Forçar o vómito",
+        "Deixar a pessoa dormir",
+        "Dar água sem orientação"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q19",
+      "question": "Em caso de inalação de fumo, a vítima deve:",
+      "options": [
+        "Ser retirada para ar fresco",
+        "Continuar a respirar no local",
+        "Esconder-se",
+        "Tomar uma bebida quente"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q20",
+      "question": "Quais são os três passos principais na avaliação inicial de uma vítima inconsciente?",
+      "options": [
+        "Verificar segurança, avaliar resposta e verificar respiração",
+        "Pagar dívidas, dormir, comer",
+        "Ligar rádio, esperar, chamar o comandante",
+        "Correr, gritar, levantar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q21",
+      "question": "Durante RCP, o local correto para compressões torácicas é:",
+      "options": [
+        "No centro do peito, entre os mamilos",
+        "No pescoço",
+        "No estômago",
+        "No ombro"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q22",
+      "question": "A sequência correta para tratar uma vítima consciente com engasgamento é:",
+      "options": [
+        "Manobra de Heimlich",
+        "Dar água",
+        "Tentar remover o objeto à força",
+        "Cobrir o rosto"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q23",
+      "question": "Uma fratura suspeita deve ser estabilizada:",
+      "options": [
+        "Com imobilização sem mover desnecessariamente",
+        "Com massagens vigorosas",
+        "Movendo o membro de volta",
+        "Deixando solta"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q24",
+      "question": "Ao tratar uma hemorragia grave, a primeira ação é:",
+      "options": [
+        "Aplicar pressão direta sobre o local",
+        "Esperar que pare sozinho",
+        "Lavar a ferida com água do mar",
+        "Remover o penso para ver melhor"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q25",
+      "question": "Quando aplicar um penso compressivo?",
+      "options": [
+        "Quando a pressão direta não é suficiente para estancar a hemorragia",
+        "Quando não há hemorragia",
+        "Para tratar dor",
+        "Para hidratar a pele"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q26",
+      "question": "Qual é a forma correta de verificar se uma vítima está respirando?",
+      "options": [
+        "Olhar, escutar e sentir a respiração",
+        "Segurar o pulso",
+        "Levantar as pernas",
+        "Perguntar se está bem"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q27",
+      "question": "O que é a 'posição de recuperação' em primeiros socorros?",
+      "options": [
+        "Posição lateral de segurança para vítimas inconscientes que respiram",
+        "Lugar onde se guarda o kit",
+        "Uma técnica de compressão",
+        "Um tipo de ligadura"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q28",
+      "question": "Em caso de insolação, a primeira medida é:",
+      "options": [
+        "Levar a vítima para sombra e hidratar",
+        "Colocar a vítima ao sol",
+        "Dar bebida alcoólica",
+        "Fazer exercício"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q29",
+      "question": "Para prevenir infeções, é essencial:",
+      "options": [
+        "Lavar as mãos antes e após o socorro",
+        "Tocar sem luvas",
+        "Reutilizar compressas",
+        "Ignorar hemorragias"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q30",
+      "question": "Se uma vítima estiver em choque, deve-se:",
+      "options": [
+        "Manter calor e deitar com pés elevados",
+        "Deixá-la caminhar",
+        "Dar bebidas frias",
+        "Forçar exercícios"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q31",
+      "question": "Qual é a forma correta de tratar uma queimadura de 1º grau?",
+      "options": [
+        "Arrefecer com água corrente fria",
+        "Passar pomada sem limpar",
+        "Rebentar bolhas",
+        "Cobrir com pano sujo"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q32",
+      "question": "Ao usar um DAE (desfibrilhador automático externo), o que deve ser feito primeiro?",
+      "options": [
+        "Ligar o dispositivo e seguir as instruções de voz",
+        "Tocar nos eletrodos",
+        "Mover a vítima",
+        "Ignorar as instruções"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q33",
+      "question": "O uso de luvas descartáveis na prestação de socorros serve para:",
+      "options": [
+        "Proteger o prestador e a vítima de contaminações",
+        "Evitar que a pessoa se mova",
+        "Melhorar a aderência",
+        "Manter as mãos limpas"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q34",
+      "question": "Se uma pessoa está com suspeita de fratura exposta, a melhor ação é:",
+      "options": [
+        "Não mover e cobrir com penso estéril",
+        "Esfregar a área",
+        "Mover o osso de volta",
+        "Dar analgésico sem avaliação"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q35",
+      "question": "Qual é a melhor forma de lidar com uma lesão por pressão prolongada?",
+      "options": [
+        "Trocar de posição regularmente",
+        "Aplicar calor intenso",
+        "Massajar vigorosamente",
+        "Ignorar"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q36",
+      "question": "O que deve conter um kit básico de primeiros socorros a bordo?",
+      "options": [
+        "Ligaduras, antisséptico, tesoura, luvas",
+        "Ferramentas, vela, fósforos",
+        "Aparelhos eletrónicos",
+        "Roupas extras"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q37",
+      "question": "Ao atender uma vítima com convulsões, a prioridade é:",
+      "options": [
+        "Proteger a cabeça e não colocar objetos na boca",
+        "Segurar os braços com força",
+        "Colocar algo na boca",
+        "Segurar a vítima em pé"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q38",
+      "question": "Quando se deve procurar ajuda médica profissional?",
+      "options": [
+        "Quando houver sinais de gravidade (ex.: perda de consciência ou hemorragia incontrolável)",
+        "Quando a pessoa reclamar",
+        "Sempre, mesmo para pequenos cortes",
+        "Nunca"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q39",
+      "question": "Para evitar hipoglicemia em tripulantes diabéticos, é importante:",
+      "options": [
+        "Manter lanches e água acessíveis e monitorizar sinais",
+        "Evitar comer",
+        "Beber apenas água salgada",
+        "Dormir mais"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q40",
+      "question": "O que deve ser feito se alguém tiver uma picada de animal marinho?",
+      "options": [
+        "Lavar com água salgada e procurar assistência médica",
+        "Lavar com água doce quente",
+        "Ignorar",
+        "Aplicar creme"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q41",
+      "question": "Em caso de desidratação, a medida correta é:",
+      "options": [
+        "Fornecer líquidos e repor sais minerais",
+        "Dar apenas sumo de fruta",
+        "Fazer a pessoa correr",
+        "Deixar a pessoa em silêncio"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q42",
+      "question": "O que indica que uma queimadura pode ser grave?",
+      "options": [
+        "Cobertura grande, bolhas ou dor intensa",
+        "Cor avermelhada leve",
+        "Coceira leve",
+        "Pequena mancha seca"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q43",
+      "question": "Ao encontrar uma vítima com suspeita de lesão na coluna, deve-se:",
+      "options": [
+        "Manter a cabeça e tronco alinhados e não mover",
+        "Virar a vítima de lado imediatamente",
+        "Sentar a vítima",
+        "Não prestar assistência"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q44",
+      "question": "Qual é a melhor forma de prevenir infeções durante pensos?",
+      "options": [
+        "Usar materiais estéreis e mãos limpas",
+        "Usar o que estiver à mão",
+        "Deixar o ferimento exposto",
+        "Aplicar óleo"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q45",
+      "question": "Para diminuir o risco de queda em marejadas, o que se deve fazer?",
+      "options": [
+        "Usar calçado antiderrapante e manter mãos livres",
+        "Correr pelo convés",
+        "Usar chinelos",
+        "Cair de propósito"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q46",
+      "question": "O que é a posição de recuperação?",
+      "options": [
+        "Uma posição lateral segura para manter vias aéreas abertas",
+        "Sentar no chão",
+        "Deitar de barriga para baixo",
+        "Ficar em pé"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q47",
+      "question": "Ao administrar RCP em adultos, a frequência de compressões deve ser aproximadamente:",
+      "options": [
+        "100 a 120 compressões por minuto",
+        "50 compressões por minuto",
+        "200 compressões por minuto",
+        "10 compressões por minuto"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q48",
+      "question": "Para evitar agravamento de uma queimadura química, deve-se:",
+      "options": [
+        "Enxaguar abundantemente com água limpa",
+        "Aplicar álcool",
+        "Esfregar com pano",
+        "Cobrir com óleo"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q49",
+      "question": "Qual é o sinal de que alguém pode estar a sofrer um choque térmico?",
+      "options": [
+        "Pele quente e úmida, confusão e cefaleia",
+        "Pele fria e lábios azulados",
+        "Sono profundo",
+        "Aumento do apetite"
+      ],
+      "correct_answer": 0
+    },
+    {
+      "id": "a-vi-1-3-q50",
+      "question": "Em caso de entrada de água no casco, a primeira ação deve ser:",
+      "options": [
+        "Isolar a fonte e notificar o comandante",
+        "Continuar a navegar",
+        "Abrir todas as válvulas",
+        "Ignorar"
+      ],
+      "correct_answer": 0
+    }
+  ]
+}

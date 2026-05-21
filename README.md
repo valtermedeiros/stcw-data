@@ -5,7 +5,7 @@ This repository is the **source of truth** for questions consumed by the web app
 
 ---
 
-## English
+# English 🇺🇸/🇬🇧
 
 ### Layout
 
@@ -64,15 +64,9 @@ More exams or modules can be added later by extending `stcw/index.json` and addi
 
 Anyone can **pull** this repo locally to work offline or to propose changes—no access to the private app repo is required to improve the data.
 
-The quiz website exposes a public **`/contribuir`** page (contributions hub) with a guide, a simple JSON helper, and **open Pull Requests** for this repository. Maintainers can track the same PR list from the private app’s **`/admin`** tab “Contribuições (PRs)”.
-
-### Syncing with the web app
-
-The quiz app reads **only** from this repository via the GitHub API. Edit JSON here (or via the app’s `/admin` when configured) and push; there is no bundled question fallback in the app anymore.
-
 ---
 
-## Português (pt-PT)
+# Português (pt-PT) 🇵🇹
 
 ### Estrutura
 
@@ -96,13 +90,9 @@ As quatro linhas da tabela na secção em inglês correspondem aos módulos do *
 
 Qualquer pessoa pode fazer **pull** deste repositório para trabalhar offline ou propor melhorias—**não é necessário** acesso ao repositório privado da aplicação para contribuir com dados.
 
-### Sincronizar com a app
-
-A aplicação lê **apenas** este repositório via API GitHub. Edita os JSON aqui (ou pelo `/admin` da app) e faz push.
 
 ---
 
 ## Licence / licença
 
-Unless stated otherwise, content is contributed for use with the STCW quiz project.  
-Add a `LICENSE` file to this repo if you want explicit terms (e.g. CC BY-SA for text).
+MIT
